@@ -1,0 +1,11 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #fbfefd;
+  color: #1f3b3a;
+}
+
+#root {
+  min-height: 100vh;
+}

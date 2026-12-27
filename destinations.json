@@ -1,0 +1,22 @@
+{
+  "note": "Tautan koleksi ke situs GitHub Pages yang baru. 52shuku GL membuka baihe-book. Fanfic GL membuka beranda fanfic-book; setiap kelompok membuka halaman dalam /fanfic/<slug>/ yang situs itu terbitkan.",
+  "collections": {
+    "52shuku": "https://ropzten.github.io/baihe-book/",
+    "fanfic": "https://ropzten.github.io/fanfic-book/"
+  },
+  "fanficGroups": {
+    "caivi": "https://ropzten.github.io/fanfic-book/fanfic/caivi-beranda/",
+    "homumado": "https://ropzten.github.io/fanfic-book/fanfic/homumado/",
+    "shiznat": "https://ropzten.github.io/fanfic-book/fanfic/shiznat/",
+    "saki": "https://ropzten.github.io/fanfic-book/fanfic/saki/",
+    "keqing-ganyu": "https://ropzten.github.io/fanfic-book/fanfic/keqing-ganyu/",
+    "ei-yae-miko": "https://ropzten.github.io/fanfic-book/fanfic/ei-yae-miko/",
+    "nanoha-fate": "https://ropzten.github.io/fanfic-book/fanfic/nanoha-fate/",
+    "kotori-umi": "https://ropzten.github.io/fanfic-book/fanfic/kotori-umi/",
+    "maki-nico": "https://ropzten.github.io/fanfic-book/fanfic/maki-nico/",
+    "yang-blake": "https://ropzten.github.io/fanfic-book/fanfic/yang-blake/",
+    "catra-adora": "https://ropzten.github.io/fanfic-book/fanfic/catra-adora/",
+    "korra-asami": "https://ropzten.github.io/fanfic-book/fanfic/korra-asami/",
+    "bubblegum-marceline": "https://ropzten.github.io/fanfic-book/fanfic/bubblegum-marceline/"
+  }
+}
