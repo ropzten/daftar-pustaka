@@ -9,12 +9,11 @@ Halaman rak dan katalog lengkap tidak disalin ke situs ini. Koleksi itu tinggal 
 
 ## Footer
 
-Setiap halaman menampilkan footer dengan tautan ke situs pustaka lain:
+Setiap halaman menampilkan footer **Daftar pustaka kita** dengan tautan teks:
 
-- Buku fanfic: https://ropzten.github.io/fanfic-book/
-- Buku Baihe: https://ropzten.github.io/baihe-book/
-
-Label **Daftar pustaka** menandai situs ini dan tidak menjadi tautan.
+- **Daftar pustaka** menandai situs ini dan tidak menjadi tautan
+- **Fanfic book**: https://ropzten.github.io/fanfic-book/
+- **Baihe book**: https://ropzten.github.io/baihe-book/
 
 ## Tautan tujuan
 

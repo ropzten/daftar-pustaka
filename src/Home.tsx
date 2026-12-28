@@ -213,22 +213,28 @@ export default function Home() {
 
         <footer className="bk-credit">
           <div>Daftar pustaka utama · dua koleksi terpisah</div>
-          <nav className="bk-sites" aria-label="Situs pustaka">
-            <span className="bk-site current" aria-current="page">
-              Daftar pustaka
-            </span>
-            <a className="bk-site" href={destinations.collections.fanfic}>
-              Buku fanfic
-            </a>
-            <a className="bk-site" href={destinations.collections["52shuku"]}>
-              Buku Baihe
-            </a>
-          </nav>
           <div className="bk-note">
             Tautan koleksi diatur di <code>destinations.json</code>. Katalog
             52shuku GL membuka baihe-book. Kelompok fanfic membuka halaman dalam
             di fanfic-book.
           </div>
+        </footer>
+
+        <footer className="library-footer">
+          <div className="library-footer-kicker">Daftar pustaka kita</div>
+          <nav className="library-footer-nav" aria-label="Tautan daftar pustaka">
+            <span className="library-footer-current" aria-current="page">
+              Daftar pustaka
+            </span>
+            <span className="library-footer-sep" aria-hidden="true">
+              ·
+            </span>
+            <a href={destinations.collections.fanfic}>Fanfic book</a>
+            <span className="library-footer-sep" aria-hidden="true">
+              ·
+            </span>
+            <a href={destinations.collections["52shuku"]}>Baihe book</a>
+          </nav>
         </footer>
       </div>
     </div>
