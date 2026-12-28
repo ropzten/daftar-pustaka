@@ -219,6 +219,23 @@ export default function Home() {
             di fanfic-book.
           </div>
         </footer>
+
+        <footer className="library-footer">
+          <div className="library-footer-kicker">Daftar pustaka kita</div>
+          <nav className="library-footer-nav" aria-label="Tautan daftar pustaka">
+            <span className="library-footer-current" aria-current="page">
+              Daftar pustaka
+            </span>
+            <span className="library-footer-sep" aria-hidden="true">
+              ·
+            </span>
+            <a href={destinations.collections.fanfic}>Fanfic book</a>
+            <span className="library-footer-sep" aria-hidden="true">
+              ·
+            </span>
+            <a href={destinations.collections["52shuku"]}>Baihe book</a>
+          </nav>
+        </footer>
       </div>
     </div>
   );

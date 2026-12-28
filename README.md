@@ -7,6 +7,14 @@ Indeks pustaka pribadi di https://ropzten.github.io/daftar-pustaka/. Halaman ini
 
 Halaman rak dan katalog lengkap tidak disalin ke situs ini. Koleksi itu tinggal di situs terpisah.
 
+## Footer
+
+Setiap halaman menampilkan footer **Daftar pustaka kita** dengan tautan teks:
+
+- **Daftar pustaka** menandai situs ini dan tidak menjadi tautan
+- **Fanfic book**: https://ropzten.github.io/fanfic-book/
+- **Baihe book**: https://ropzten.github.io/baihe-book/
+
 ## Tautan tujuan
 
 Semua tautan koleksi ada di [`destinations.json`](./destinations.json).
